@@ -8,7 +8,7 @@ class Doorkeeper < Formula
     # workflow in doorkeeper/doorkeeper-cli checks it links nothing else.
     depends_on "bdw-gc"
     depends_on "gmp"
-    depends_on "openssl@3"
+    depends_on "openssl@4"
     depends_on "pcre2"
 
     on_arm do
