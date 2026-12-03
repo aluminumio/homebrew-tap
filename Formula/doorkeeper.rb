@@ -13,7 +13,7 @@ class Doorkeeper < Formula
 
     on_arm do
       url "https://github.com/aluminumio/homebrew-tap/releases/download/dk-v0.1.0/dk-darwin-arm64"
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+      sha256 "75ee6aa9ca23a1961108b44c4a61b19ada28b7369b3d7d919f459c040e9667d3"
     end
   end
 
@@ -21,7 +21,7 @@ class Doorkeeper < Formula
     # A static binary: no dependencies.
     on_intel do
       url "https://github.com/aluminumio/homebrew-tap/releases/download/dk-v0.1.0/dk-linux-x86_64"
-      sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+      sha256 "c828d7e913944639f62bba285850e722c66f5fbac96568c119fa40188f45d8c6"
     end
   end
 
