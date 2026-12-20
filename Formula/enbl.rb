@@ -1,7 +1,7 @@
 class Enbl < Formula
   desc "CLI for the Enable AI workforce platform"
   homepage "https://enable.io"
-  version "0.39.45"
+  version "0.39.46"
   license "MIT"
 
   on_macos do
@@ -9,12 +9,12 @@ class Enbl < Formula
     depends_on "openssl@3"
 
     on_arm do
-      url "https://github.com/aluminumio/homebrew-tap/releases/download/enbl-v0.39.45/enbl-darwin-arm64"
-      sha256 "98a0344739e3400e1fbb4dd442b223a366cc038f39483715ef378e0ade4700bc"
+      url "https://github.com/aluminumio/homebrew-tap/releases/download/enbl-v0.39.46/enbl-darwin-arm64"
+      sha256 "771375cf46b09613151d294d909b9562174a9eae760e7d66ac5eeb13e6f5369d"
 
       # enbl-bar: the session sync in the menu bar.
       resource "enbl-bar" do
-        url "https://github.com/aluminumio/homebrew-tap/releases/download/enbl-v0.39.45/enbl-bar-darwin-arm64"
+        url "https://github.com/aluminumio/homebrew-tap/releases/download/enbl-v0.39.46/enbl-bar-darwin-arm64"
         sha256 "de5199b220784cc67a57016c0bac96aa9bb2f77efb2e1873de8e83b03d8fb73f"
       end
     end
@@ -22,8 +22,8 @@ class Enbl < Formula
 
   on_linux do
     on_intel do
-      url "https://github.com/aluminumio/homebrew-tap/releases/download/enbl-v0.39.45/enbl-linux-amd64"
-      sha256 "513bfe248837b46c943e057da61771f66805811518398b2cee0f716713a789cd"
+      url "https://github.com/aluminumio/homebrew-tap/releases/download/enbl-v0.39.46/enbl-linux-amd64"
+      sha256 "43e3c657505efbdce643c3d31cee33acee5911775522db81c2a0f0c65e30558f"
     end
   end
 
